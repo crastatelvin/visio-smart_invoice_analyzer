@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/images/visio-logo.png" alt="VISIO logo" width="180"/>
+
 # 👁️ VISIO
 
 ### Smart Invoice Analyzer — Multimodal Document Intelligence With Live Scanner UI
